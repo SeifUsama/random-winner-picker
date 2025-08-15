@@ -1,0 +1,47 @@
+body{
+    background-color: #91a6ba;
+}
+
+#countdown{
+    color:brown;
+    padding: 10px;
+}
+
+#loader{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+}
+
+.con_loader{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-color:#000000c7;
+}
+
+#winner{
+    display:none;
+}
+
+.list-group-item{
+    background-color: transparent;
+}
+
+img{
+  
+    top:50%;
+    left:50%;
+    width : 200px;
+    height: 200px;
+    border-radius: 100px;
+    max-width: 100%;
+}
+
+.modal-header .btn-close {
+  margin-left: 300px;
+}
